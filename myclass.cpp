@@ -5,7 +5,8 @@ MyClass::MyClass() {
 
 MyClass::MyClass(int x_) { 
   x = x_;
-  int y = x
+    int y = x;
+    int z = y;
 }
 
 int MyClass::getX() { 
